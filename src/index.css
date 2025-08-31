@@ -1,0 +1,146 @@
+/* ===== Reset & Font ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: #f9fafb;
+  color: #111827;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* ===== Main Container ===== */
+.app-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 720px;
+  padding: 2rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Question ===== */
+.question {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #1f2937;
+}
+
+/* ===== Options ===== */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.option-btn {
+  padding: 0.9rem 1.2rem;
+  border: 2px solid transparent;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: left;
+  background: #f3f4f6;
+  color: #111827;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.option-btn:hover {
+  background: #e5e7eb;
+}
+
+/* ✅ Selected Option Style */
+.option-btn.selected {
+  background: #dbeafe;
+  border: 2px solid #2563eb;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+/* ===== Bottom Bar ===== */
+.bottom-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+/* ✅ Compact Score Badge */
+.score {
+  display: inline-block;
+  font-weight: 600;
+  font-size: 0.8rem;   /* 🔹 Chhota */
+  color: #2563eb;
+  background: #e0f2fe;
+  padding: 0.25rem 0.6rem;   /* 🔹 Compact padding */
+  border-radius: 999px;      /* 🔹 Perfect pill shape */
+  box-shadow: 0 1px 4px rgba(37, 99, 235, 0.12);
+  line-height: 1;            /* 🔹 Ek hi line mai */
+}
+
+
+/* ===== Buttons ===== */
+button {
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.next-btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 500;
+  background: linear-gradient(135deg, #10b981, #34d399);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+}
+
+.next-btn:hover {
+  background: linear-gradient(135deg, #059669, #10b981);
+}
+
+.next-btn.disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* ===== Result Screen ===== */
+.result {
+  text-align: center;
+}
+
+.result h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.result p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.restart-btn {
+  padding: 0.9rem 1.4rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 500;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+.restart-btn:hover {
+  background: linear-gradient(135deg, #1e40af, #2563eb);
+}
